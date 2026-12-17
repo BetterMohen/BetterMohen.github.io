@@ -1,8 +1,6 @@
-diff --git a/src/config/animeConfig.ts b/src/config/animeConfig.ts
-index 0bbb962..33e34fa 100644
 --- a/src/config/animeConfig.ts
 +++ b/src/config/animeConfig.ts
-@@ -40,7 +40,7 @@ import { withUserConfig } from "../utils/config-overlay.ts";
+@@ -40,6 +40,6 @@
   */
  export const animeConfig: AnimeConfig = withUserConfig("anime", {
  	/** 是否启用番剧页；false 时导航入口同步隐藏，访问 /anime/ 跳转 404 */
@@ -10,12 +8,9 @@ index 0bbb962..33e34fa 100644
 +	enable: false,
  	title: "$t:anime",
  	description: "$t:animeBanner",
- 
-diff --git a/src/config/gamesConfig.ts b/src/config/gamesConfig.ts
-index 4eb2c8a..9a6ddc1 100644
 --- a/src/config/gamesConfig.ts
 +++ b/src/config/gamesConfig.ts
-@@ -13,7 +13,7 @@ import { withUserConfig } from "../utils/config-overlay.ts";
+@@ -13,7 +13,7 @@
   * 注：游戏的具体清单数据（游戏名、开发商、封面、评分、时长、简评等）请在 `src/data/games.ts` 中维护。
   */
  export const gamesConfig: GamesConfig = withUserConfig("games", {
@@ -24,11 +19,9 @@ index 4eb2c8a..9a6ddc1 100644
  	title: "$t:games",
  	description: "$t:gamesBanner",
  	categories: [
-diff --git a/src/config/musicConfig.ts b/src/config/musicConfig.ts
-index 66e2eec..f0d3de7 100644
 --- a/src/config/musicConfig.ts
 +++ b/src/config/musicConfig.ts
-@@ -64,10 +64,10 @@ export const musicConfig: MusicConfig = withUserConfig("music", {
+@@ -64,10 +64,10 @@
  	meting: {
  		server: "netease",
  		type: "playlist",
@@ -41,11 +34,9 @@ index 66e2eec..f0d3de7 100644
  	},
  	defaultVolume: 0.7,
  	defaultMode: "sequence",
-diff --git a/src/config/sidebarConfig.ts b/src/config/sidebarConfig.ts
-index c0ca2f9..68b1b08 100644
 --- a/src/config/sidebarConfig.ts
 +++ b/src/config/sidebarConfig.ts
-@@ -27,9 +27,9 @@ export const sidebarConfig: SidebarConfig = withUserConfig("sidebar", {
+@@ -27,9 +27,9 @@
  	arrangement: "dual",
  	side: "left",
  	components: [
@@ -57,11 +48,9 @@ index c0ca2f9..68b1b08 100644
  		{
  			type: "categories",
  			enable: true,
-diff --git a/src/config/siteConfig.ts b/src/config/siteConfig.ts
-index 160a603..474c55d 100644
 --- a/src/config/siteConfig.ts
 +++ b/src/config/siteConfig.ts
-@@ -10,10 +10,10 @@ import { withUserConfig } from "../utils/config-overlay.ts";
+@@ -10,10 +10,10 @@
   * 类型见 src/types/config.ts。
   */
  export const siteConfig: SiteConfig = withUserConfig("site", {
@@ -75,7 +64,7 @@ index 160a603..474c55d 100644
  	// 电脑端顶栏标题与导航内容区域："left" 左对齐，"center" 居中。
  	topAppBar: {
  		contentAlign: "center",
-@@ -27,12 +27,12 @@ export const siteConfig: SiteConfig = withUserConfig("site", {
+@@ -27,12 +27,12 @@
  		reduceMotion: true, // 是否展示减少动效切换
  		texture: true, // 是否展示背景纹理选择
  	},
