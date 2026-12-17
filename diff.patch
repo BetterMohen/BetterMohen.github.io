@@ -66,11 +66,11 @@ index 160a603..474c55d 100644
   */
  export const siteConfig: SiteConfig = withUserConfig("site", {
 -	site: "https://shirone.mysqil.com/",
-+	site: "https://blog-xiaocaoooo.parallel-sekai.org/",
++	site: "https://bettermohen.github.io/",
  	base: "/",
 -	title: "Shirone",
 -	subtitle: "A Material 3 anime blog",
-+	title: "Mizuki",
++	title: "Sakura (BetterMohen)",
 +	subtitle: "A blog",
  	// 电脑端顶栏标题与导航内容区域："left" 左对齐，"center" 居中。
  	topAppBar: {
